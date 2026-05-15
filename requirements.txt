@@ -1,0 +1,18 @@
+# Deep Learning
+torch>=2.0.0
+
+# Hugging Face
+transformers>=4.40.0
+datasets>=2.18.0
+huggingface_hub>=0.22.0
+
+# Optimizer 8-bit (tiết kiệm VRAM)
+bitsandbytes>=0.43.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Data
+pandas>=2.0.0
+
+# Note: google-colab được cài sẵn trên Google Colab, không cần cài thủ công
